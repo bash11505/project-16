@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Supplier</title>
+<link rel="stylesheet" href="supplier.css">
+</head>
+<body>
+
+<h1>Food Requests for Donation</h1>
+<div id="requestsContainer"></div>
+<nav>
+  <a href="home.html">← Back to Home</a>
+</nav>
+
+<script>
+function loadRequests(){
+  const container = document.getElementById("requestsContainer");
+  container.innerHTML = "";
+  let requests = JSON.parse(localStorage.getItem("foodRequests") || "[]");
+
+  if(requests.length === 0) {
+    container.innerHTML = "<p>No requests available.</p>";
+    return;
+  }
+
+  requests.forEach((req) => {
+    const div = document.createElement("div");
+    div.className = "request";
+    div.innerHTML = `
+      <p><b>Name:</b> ${req.name}</p>
+      <p><b>Phone:</b> ${req.phone}</p>
+      <p><b>Food Type:</b> ${req.foodType}</p>
+      <p><b>Urgency:</b> ${req.urgency}</p>
+      <p><b>Address:</b> ${req.address}</p>
+      <p><b>Status:</b> ${req.status}</p>
+      <button onclick="takeFromDonor(${req.id})" ${req.status !== 'Pending' ? 'disabled' : ''}>Food Taken from Donor</button>
+      <button onclick="donate(${req.id})" ${req.status !== 'Food Taken 🍽️' ? 'disabled' : ''}>Donate to Recipient</button>
+      <button onclick="donateToPoor(${req.id})" ${req.status !== 'Food Taken 🍽️' ? 'disabled' : ''}>Donate to Poor People</button>
+    `;
+    container.appendChild(div);
+  });
+}
+
+// Step 1: Mark food as taken from donor
+function takeFromDonor(id){
+  let requests = JSON.parse(localStorage.getItem("foodRequests") || "[]");
+  requests = requests.map(r => {
+    if(r.id === id) r.status = "Food Taken 🍽️";
+    return r;
+  });
+  localStorage.setItem("foodRequests", JSON.stringify(requests));
+  alert("Food taken from donor successfully!");
+  loadRequests();
+}
+
+// Step 2: Donate to recipient and remove request
+function donate(id){
+  let requests = JSON.parse(localStorage.getItem("foodRequests") || "[]");
+  requests = requests.filter(r => r.id !== id); // Remove from list
+  localStorage.setItem("foodRequests", JSON.stringify(requests));
+  alert("You have donated food to the recipient! The request is removed.");
+  loadRequests();
+}
+
+// Step 3: Donate to poor people and remove request
+function donateToPoor(id){
+  let requests = JSON.parse(localStorage.getItem("foodRequests") || "[]");
+  requests = requests.filter(r => r.id !== id); // Remove from list
+  localStorage.setItem("foodRequests", JSON.stringify(requests));
+  alert("You have donated food to poor people! The request is removed.");
+  loadRequests();
+}
+
+loadRequests();
+</script>
+
+</body>
+</html>

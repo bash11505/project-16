@@ -1,0 +1,122 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-image: url('food.6.jpg'); /* make sure the path is correct */
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-size: 50%; /* adjust size */
+  color: #333;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically center */
+  align-items: center;     /* horizontally center */
+  min-height: 100vh;
+  padding: 30px;
+}
+
+/* Main heading */
+h1 {
+  color: #1565c0;
+  margin-bottom: 20px;
+  font-size: 2em;
+  letter-spacing: 0.5px;
+  text-align: center;
+}
+
+/* Contact/Request box - no background now */
+.contact-box {
+  padding: 30px;
+  border-radius: 12px;
+  width: 80%;
+  max-width: 600px;
+  text-align: center;
+  box-shadow: none; /* remove shadow */
+  backdrop-filter: blur(5px); /* optional: adds slight blur for readability */
+}
+
+/* Paragraphs */
+p {
+  font-size: 1rem;
+  margin-bottom: 10px;
+  color: #fff; /* change text color so it shows on background */
+}
+
+p span {
+  font-weight: bold;
+  color: #ffd700; /* optional: highlight span text */
+}
+
+/* Textarea */
+textarea {
+  width: 90%;
+  height: 120px;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  resize: vertical;
+  background-color: rgba(255,255,255,0.6); /* slightly transparent */
+  transition: border-color 0.3s;
+}
+
+textarea:focus {
+  border-color: #1565c0;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  background-color: #1565c0;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  margin: 15px 10px;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #0d47a1;
+  transform: scale(1.05);
+}
+
+/* Buttons inside links */
+a button {
+  background-color: #6c757d;
+}
+
+a button:hover {
+  background-color: #5a6268;
+}
+
+/* Footer */
+footer {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #fff;
+  text-align: center;
+}
+/* Feedback / comment section */
+.comments {
+  margin-top: 30px;
+  text-align: left;
+  max-width: 600px;
+  width: 100%;
+}
+
+/* Individual comment box */
+.comment {
+  background-color: rgba(255, 255, 255, 0.9); /* solid/near-solid white for visibility */
+  color: #000; /* black text */
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  box-shadow: 0px 1px 3px rgba(0,0,0,0.1);
+  word-wrap: break-word;
+}
+
+.comment strong {
+  color: #1565c0; /* highlight for strong text */
+}

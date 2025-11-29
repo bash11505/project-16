@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact FOODY</title>
+  <link rel="stylesheet" href="Contact.css">
+</head>
+<body>
+
+  <div class="contact-box">
+    <h1>📞 Contact Us</h1>
+    <p><span>Email:</span> support@foody.com</p>
+    <p><span>Phone:</span> +91 93911 60842</p>
+    <p><span>Instagram:</span> @foody</p>
+
+    <hr style="margin: 25px 0; border: 0.5px solid #ccc;">
+
+    <h1>📝 Feedback</h1>
+    <p>Your feedback helps us improve and serve better!</p>
+    <textarea id="feedbackInput" placeholder="Write your feedback here..."></textarea><br>
+    <button onclick="submitFeedback()">Submit</button>
+    <a href="Home.html"><button type="reset">Back to Home</button></a>
+  </div>
+
+  <!-- Live comments section -->
+  <div class="comments" id="commentsSection">
+    <h2>💬 Comments</h2>
+    <!-- Comments will appear here -->
+  </div>
+
+  <footer>© 2025 Foody Store | Spreading Happiness Through Food</footer>
+
+  <script>
+    function submitFeedback() {
+      const input = document.getElementById('feedbackInput');
+      const text = input.value.trim();
+
+      if(text === "") {
+        alert("Please write some feedback before submitting!");
+        return;
+      }
+
+      const commentSection = document.getElementById('commentsSection');
+
+      // Create comment div
+      const commentDiv = document.createElement('div');
+      commentDiv.className = 'comment';
+
+      // Add username placeholder (you can extend this later to actual names)
+      commentDiv.innerHTML = `<strong>Anonymous:</strong> ${text}`;
+
+      // Add the comment at the top
+      commentSection.insertBefore(commentDiv, commentSection.children[1]);
+
+      // Clear the textarea
+      input.value = '';
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,112 @@
+/* Reset default spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background image and gradient overlay */
+.home-container {
+  background-image: url(/P1.jpeg.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  font-family: Arial, Helvetica, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Smooth gradient from white → transparent → black */
+.home-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    rgba(255, 255, 255, 0.8) 0%,      /* Top white */
+    rgba(255, 255, 255, 0.4) 35%,    
+    rgba(0, 0, 0, 0.4) 65%,          
+    rgba(0, 0, 0, 0.7) 100%          
+  );
+  z-index: 0;
+}
+
+/* Top navigation bar */
+.top-menu {
+  position: absolute;
+  top: 15px;
+  right: 40px;
+  z-index: 2;
+}
+
+.top-menu a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  border: 1px solid black;
+  padding: 6px 15px;
+  border-radius: 15px;
+  margin-left: 10px;
+  font-size: 14px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.top-menu a:hover {
+  background-color: black;
+  color: white;
+}
+
+/* Center big buttons */
+.big-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 250px;
+  gap: 40px;
+  z-index: 2;
+  position: relative;
+}
+
+/* Buttons design */
+.big-buttons a {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 60px 50px;
+  font-size: 18px;
+  border: 3px solid #222;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.5);
+  transition: all 0.3s ease, box-shadow 0.4s ease;
+}
+
+/* Hover effect — light glow */
+.big-buttons a:hover {
+  background-color: rgb(43, 255, 0);
+  transform: scale(1.07);
+  box-shadow: 0 0 25px rgba(5, 175, 226, 0.87);
+}
+
+/* Click (active) glow effect */
+.big-buttons a:active {
+  transform: scale(0.98);
+  box-shadow: 0 0 35px rgb(0, 217, 255), 0 0 60px rgba(255, 150, 0, 0.9);
+  background-color: #62f301;
+  border-color: #00d9ff;
+}
+
+/* Optional FOODY heading */
+h1 {
+  position: absolute;
+  top: 60px;
+  left: 100px;
+  font-size: 100px;
+  letter-spacing: 6px;
+  color: rgba(50, 50, 50, 0.8);
+  z-index: 2;
+}

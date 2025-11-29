@@ -1,0 +1,111 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Style */
+body {
+    background-image: url(food.1.jpg);
+    text-align: center;
+    padding: 20px;
+}
+
+/* Main Heading */
+h1 {
+    font-size: 40px;
+    color: #ff5500;
+    margin-top: 10px;
+    margin-right: 700px;
+    padding-right: 700px;
+}
+
+h6 {
+    font-size: 16px;
+    color: #fdfdfd;
+    margin-bottom: 30px;
+    margin-right: 700px;
+    padding-right: 700px;
+}
+
+/* Section Titles */
+h2 {
+    color: #ffffff;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    margin-left: 0px;
+    margin-right: 600px;;
+    padding-right: 500px;
+}
+
+/* FORM STYLE */
+form {
+    background: rgb(243, 241, 241);
+    width: 330px;
+    margin-left: 300px ;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(255, 254, 254, 0.2);
+    text-align: left;
+    padding:50px;
+
+    /* ✅ GLOW ANIMATION ADDED */
+    animation: glowBlink 2s infinite;
+}
+
+/* ✅ Keyframes For Blinking / Lighting Effect */
+@keyframes glowBlink {
+    0% {
+        box-shadow: 0 0 10px #ffffff;
+        border: 1px solid #f3f1f0;
+    }
+    50% {
+        box-shadow: 0 0 25px #ffffff;
+        border: 1px solid #ffffff;
+    }
+    100% {
+        box-shadow: 0 0 10px #e7e5e5;
+        border: 1px solid #fdfbf9;
+    }
+}
+
+/* Labels */
+form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #0c0c0c;
+    margin-right:450px;
+    padding-left:40px;
+}
+
+/* Input Fields */
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #aa0707;
+    border-radius: 6px;
+    font-size: 15px;
+    padding-left:50px;
+}
+
+/* Buttons */
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff5500;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+form button:hover {
+    background-color: #00cc0a;
+}

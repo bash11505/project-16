@@ -1,0 +1,95 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Background */
+body {
+    background-image: url(food.1.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 20px;
+    text-align: center;
+}
+
+/* SIGNUP Heading */
+h3 {
+    font-size: 32px;
+    color: #ff5500;
+    margin-right:500px;
+    padding-right: 650px;
+    margin-bottom: 20px;
+}
+
+/* FORM BOX */
+form {
+    background: rgba(255, 255, 255, 0.95);
+    width: 330px;
+    margin-left: 300px;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(255, 255, 255, 0.3);
+    text-align: left;
+
+    /* Glow Animation */
+    animation: glowBlink 2s infinite;
+}
+
+/* Glow Keyframes */
+@keyframes glowBlink {
+    0% {
+        box-shadow: 0 0 10px #ffffff;
+        border: 1px solid #f3f1f0;
+    }
+    50% {
+        box-shadow: 0 0 25px #ffffff;
+        border: 1px solid #ffffff;
+    }
+    100% {
+        box-shadow: 0 0 10px #e7e5e5;
+        border: 1px solid #fdfbf9;
+    }
+}
+
+/* Labels */
+form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #0e0e0e;
+    padding-left: 10px;
+}
+
+/* Input Fields */
+form input[type="text"],
+form input[type="email"],
+form input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 15px;
+    border: 1px solid #aa0707;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+/* Submit Button */
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff5500;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+form button:hover {
+    background-color: #00cc0a;
+}

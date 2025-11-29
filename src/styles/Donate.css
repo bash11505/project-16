@@ -1,0 +1,117 @@
+/* Basic Page Style */
+.donate-container {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background: #f7f7f7;
+    min-height: 100vh;
+}
+
+/* Main Heading */
+h1 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+/* Note */
+p {
+    font-size: 16px;
+    background: #fff3cd;
+    padding: 10px;
+    border-left: 5px solid #ffca28;
+    width: 70%;
+    margin: 10px auto;
+}
+
+/* Navigation */
+nav a {
+    text-decoration: none;
+    color: white;
+    background: #2e7d32;
+    padding: 8px 16px;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+nav a:hover {
+    background: #1b5e20;
+}
+
+/* Table Styling */
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+table th {
+    background: #2e7d32;
+    color: white;
+    padding: 12px;
+    font-size: 18px;
+}
+
+table td {
+    text-align: center;
+    padding: 10px;
+    font-size: 16px;
+}
+
+/* Food Images */
+table img {
+    width: 80px;
+    height: 70px;
+    border-radius: 6px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+}
+
+/* Dropdown */
+select {
+    padding: 10px;
+    margin-left: 45%;
+    font-size: 15px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
+
+
+/* Textarea */
+textarea {
+    display: block;
+    margin: auto;
+    width: 70%;
+    border-radius: 6px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    font-size: 15px;
+}
+
+/* Submit Button */
+button {
+    display: block;
+    margin: 20px auto;
+    background: #2e7d32;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 18px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1b5e20;
+}
+
+/* Section Heading */
+h3 {
+    text-align: center;
+    margin-top: 30px;
+    color: #1b5e20;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Help Us - FOODY</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fff8e1, #ffe0b2);
+      height: 100vh;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    h1 {
+      color: #e65100;
+      margin-top: 30px;
+      font-size: 36px;
+    }
+
+    p {
+      color: #444;
+      font-size: 18px;
+      max-width: 600px;
+      text-align: center;
+      margin: 10px 0 30px;
+      line-height: 1.6;
+    }
+
+    .help-container {
+      background: white;
+      padding: 35px;
+      border-radius: 20px;
+      width: 480px;
+      box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+
+    .help-container:hover {
+      transform: scale(1.02);
+    }
+
+    .help-option {
+      background-color: #ff9800;
+      color: black;
+      padding: 12px;
+      border-radius: 12px;
+      text-align: center;
+      margin: 12px 0;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .help-option:hover {
+      background-color: #e65100;
+      color: white;
+      box-shadow: 0 0 15px rgba(255,165,0,0.9);
+    }
+
+    a.back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      background-color: #f57c00;
+      color: white;
+      text-decoration: none;
+      padding: 10px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    a.back-btn:hover {
+      background-color: #e65100;
+      box-shadow: 0 0 12px rgba(230,81,0,0.6);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      text-align: center;
+      color: #666;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Help Us 🤝</h1>
+  <p>Join our mission to fight hunger and reduce food waste.  
+     You can contribute in several meaningful ways:</p>
+
+  <div class="help-container">
+    <div class="help-option" onclick="alert('Redirecting to food donation form...')">🍛 Donate Surplus Food</div>
+    <div class="help-option" onclick="alert('Thank you for your interest! We’ll contact you soon.')">🙋‍♂️ Volunteer to Deliver Food</div>
+    <div class="help-option" onclick="alert('Share our campaign with your friends and family!')">📢 Spread Awareness</div>
+    <div class="help-option" onclick="alert('Redirecting to monetary donation page...')">💰 Contribute Funds</div>
+
+    <a href="Home.html" class="back-btn">← Back to Home</a>
+  </div>
+
+  <footer>
+    © 2025 FOODY | Serving Happiness 🍲
+  </footer>
+</body>
+</html>

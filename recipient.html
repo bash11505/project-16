@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recipient</title>
+<style>
+/* General body styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to bottom, #fff8e1, #ffe0b2);
+  margin: 0;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Heading */
+h1 {
+  color: #e65100;
+  margin-top: 20px;
+}
+
+/* Form styling */
+form {
+  background: white;
+  padding: 30px 35px;
+  border-radius: 20px;
+  width: 400px;
+  margin: 40px auto;
+  box-shadow: 0 0 25px rgba(0,0,0,0.15);
+  text-align: left;
+  transition: transform 0.3s ease-in-out;
+}
+
+form:hover {
+  transform: scale(1.02);
+}
+
+/* Labels and inputs */
+label {
+  font-weight: 600;
+  display: block;
+  margin: 12px 0 6px;
+  color: #444;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box;
+  margin-bottom: 12px;
+  transition: border 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #ff9800;
+  outline: none;
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  background-color: #ff9800;
+  color: black;
+  border: none;
+  padding: 12px;
+  font-size: 17px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+button:hover {
+  background-color: #e65100;
+  color: white;
+  box-shadow: 0 0 15px rgba(255,165,0,0.9);
+}
+
+/* Tracking info */
+#tracking {
+  display: none;
+  background: rgba(255, 243, 224, 0.95);
+  padding: 25px;
+  border-radius: 20px;
+  width: 420px;
+  margin: 30px auto;
+  box-shadow: 0 0 20px rgba(0,0,0,0.2);
+  text-align: left;
+}
+
+#tracking h2 {
+  color: #e65100;
+  text-align: center;
+}
+
+/* Navigation link */
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: #f57c00;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background-color: #e65100;
+  box-shadow: 0 0 12px rgba(230,81,0,0.6);
+}
+</style>
+</head>
+<body>
+
+<h1>WELCOME TO FOODY STORE 🍲</h1>
+
+<nav>
+  <a href="home.html">← Back to Home</a>
+</nav>
+
+<form id="recipientForm">
+  <input type="text" id="name" placeholder="Full Name" required>
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+  <select id="foodType" required>
+    <option value="">Select Food Type</option>
+    <option>Cooked Food</option>
+    <option>Groceries</option>
+    <option>Fruits & Vegetables</option>
+    <option>Dry Rations</option>
+  </select>
+  <select id="urgency">
+    <option value="normal">Normal</option>
+    <option value="urgent">Urgent</option>
+  </select>
+  <textarea id="address" rows="4" placeholder="Address" required></textarea>
+  <button type="button" id="needBtn">Submit Request</button>
+</form>
+
+<div id="tracking">
+  <h2>Food Delivery Tracking 🚚</h2>
+  <p id="status">Status: Request received ✅</p>
+</div>
+
+<script>
+document.getElementById("needBtn").addEventListener("click", function() {
+  const name = document.getElementById("name").value.trim();
+  const phone = document.getElementById("phone").value.trim();
+  const foodType = document.getElementById("foodType").value;
+  const urgency = document.getElementById("urgency").value;
+  const address = document.getElementById("address").value.trim();
+
+  if(!name || !phone || !foodType || !address){
+    alert("Please fill all required fields.");
+    return;
+  }
+
+  // Save request in localStorage
+  let requests = JSON.parse(localStorage.getItem("foodRequests") || "[]");
+  const requestId = Date.now();
+  requests.push({id: requestId, name, phone, foodType, urgency, address, status:"Pending"});
+  localStorage.setItem("foodRequests", JSON.stringify(requests));
+
+  document.getElementById("tracking").style.display = "block";
+  document.getElementById("status").innerText = "Status: Request received ✅";
+  alert("Your food request has been submitted!");
+});
+</script>
+
+</body>
+</html>
