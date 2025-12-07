@@ -26,11 +26,10 @@ function Donate() {
 
   return (
     <div className="donate-container">
-      <h1>WELCOME DONORS</h1>
-
       <nav>
         <Link to="/home">Back to Home</Link>
       </nav>
+      <h1>WELCOME DONORS</h1>
 
       <p>Note: Donate fresh food only. Do NOT donate food older than 1 day.</p>
 

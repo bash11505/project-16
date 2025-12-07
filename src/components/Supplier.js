@@ -42,7 +42,7 @@ function Supplier() {
   };
 
   return (
-    <>
+    <div className="supplier-container">
       <h1>Food Requests for Donation</h1>
       <div id="requestsContainer">
         {requests.length === 0 ? (
@@ -81,7 +81,7 @@ function Supplier() {
       <nav>
         <Link to="/home">← Back to Home</Link>
       </nav>
-    </>
+    </div>
   );
 }
 

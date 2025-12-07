@@ -1,0 +1,138 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body Style */
+.login-container {
+    background-image: url(/food.1.jpg);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Main Heading */
+.login-container h1 {
+    font-size: 40px;
+    color: #2e7d32;
+    margin-top: 10px;
+    margin-left: 50px;
+    text-align: left;
+    font-weight: bold;
+}
+
+.login-container h6 {
+    font-size: 16px;
+    color: #ffffff;
+    margin-bottom: 30px;
+    margin-left: 50px;
+    text-align: left;
+}
+
+/* Section Titles */
+.login-container h2 {
+    color: #ffffff;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    margin-left: 50px;
+    text-align: left;
+}
+
+/* FORM STYLE */
+.login-container form {
+    background: rgb(243, 241, 241);
+    width: 330px;
+    margin-left: auto;
+    margin-right: 100px;
+    margin-top: 50px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(255, 254, 254, 0.2);
+    text-align: left;
+    padding:50px;
+    float: right;
+
+    /* ✅ GLOW ANIMATION ADDED */
+    animation: glowBlink 2s infinite;
+}
+
+/* ✅ Keyframes For Blinking / Lighting Effect */
+@keyframes glowBlink {
+    0% {
+        box-shadow: 0 0 10px #ffffff;
+        border: 1px solid #f3f1f0;
+    }
+    50% {
+        box-shadow: 0 0 25px #ffffff;
+        border: 1px solid #ffffff;
+    }
+    100% {
+        box-shadow: 0 0 10px #e7e5e5;
+        border: 1px solid #fdfbf9;
+    }
+}
+
+/* Labels */
+form label {
+    font-size: 15px;
+    font-weight: bold;
+    color: #0c0c0c;
+    margin-right:450px;
+    padding-left:40px;
+}
+
+/* Input Fields */
+form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    border: 1px solid #aa0707;
+    border-radius: 6px;
+    font-size: 15px;
+    padding-left:50px;
+}
+
+/* Buttons */
+form button {
+    width: 100%;
+    padding: 10px;
+    background-color: #ff5500;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+/* Button Hover Effect */
+form button:hover {
+    background-color: #00cc0a;
+}
+
+/* Back button / Register link */
+.back-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 10px;
+    background-color: #6c757d;
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+    text-align: center;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 10px;
+}
+
+.back-btn:hover {
+    background-color: #5a6268;
+}

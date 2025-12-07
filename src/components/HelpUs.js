@@ -83,7 +83,7 @@ function HelpUs() {
         </div>
         <div
           style={styles.helpOption}
-          onClick={() => alert('Thank you for your interest! We'll contact you soon.')}
+          onClick={() => alert("Thank you for your interest! We'll contact you soon.")}
         >
           🙋‍♂️ Volunteer to Deliver Food
         </div>

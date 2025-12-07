@@ -1,9 +1,10 @@
 .contact-container {
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  background-image: url('/food.6.jpg'); /* make sure the path is correct */
+  background: linear-gradient(to bottom, rgba(101, 67, 33, 0.9), rgba(139, 90, 43, 0.9)), url('/food.6.jpg');
   background-repeat: no-repeat;
   background-position: center top;
   background-size: cover;
+  background-attachment: fixed;
   color: #333;
   display: flex;
   flex-direction: column;
@@ -11,15 +12,31 @@
   align-items: center;     /* horizontally center */
   min-height: 100vh;
   padding: 30px;
+  position: relative;
+}
+
+.contact-container::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, rgba(255, 255, 200, 0.3) 0%, transparent 70%);
+  border-radius: 50%;
+  z-index: 0;
 }
 
 /* Main heading */
-h1 {
+.contact-container h1 {
   color: #1565c0;
   margin-bottom: 20px;
   font-size: 2em;
   letter-spacing: 0.5px;
   text-align: center;
+  position: relative;
+  z-index: 1;
 }
 
 /* Contact/Request box - no background now */
@@ -31,13 +48,19 @@ h1 {
   text-align: center;
   box-shadow: none; /* remove shadow */
   backdrop-filter: blur(5px); /* optional: adds slight blur for readability */
+  background: rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 1;
 }
 
 /* Paragraphs */
-p {
+.contact-box p {
   font-size: 1rem;
   margin-bottom: 10px;
   color: #fff; /* change text color so it shows on background */
+  background: rgba(255, 215, 0, 0.3);
+  padding: 8px;
+  border-radius: 4px;
 }
 
 p span {
@@ -92,18 +115,27 @@ a button:hover {
 }
 
 /* Footer */
-footer {
+.contact-container footer {
   margin-top: 30px;
   font-size: 0.9rem;
   color: #fff;
   text-align: center;
+  position: relative;
+  z-index: 1;
 }
 /* Feedback / comment section */
-.comments {
+.contact-container .comments {
   margin-top: 30px;
   text-align: left;
   max-width: 600px;
   width: 100%;
+  position: relative;
+  z-index: 1;
+}
+
+.contact-container .comments h2 {
+  color: #fff;
+  text-align: center;
 }
 
 /* Individual comment box */

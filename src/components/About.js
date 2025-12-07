@@ -36,7 +36,9 @@ function About() {
       <h1>Donors 🍲</h1>
       <p>
         donors can donate the food and donor can apply for food. all people are eligible for this website 
-        <h4>requiremnets when donating food  </h4>
+      </p>
+      <h4>requiremnets when donating food  </h4>
+      <p>
         1.Donate the food in some plastic box <br />
         2.if it is avaible gas or fire  heat 🔥,some time for freshness before donating the food <br />
         3.dont donate 1 day or more than one day before food<br />
